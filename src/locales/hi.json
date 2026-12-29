@@ -164,7 +164,10 @@
 		"fares_and_tolls": "किराया और शुल्क"
 	},
 	"navigation": {
-		"back_to_map": "मानचित्र पर वापस जाएं"
+		"back_to_map": "मानचित्र पर वापस जाएं",
+		"main_navigation": "मुख्य नेविगेशन",
+		"more_options": "नेविगेशन के और विकल्प",
+		"options": "नेविगेशन विकल्प"
 	},
 	"status": {
 		"scheduled": "निर्धारित",
@@ -367,7 +370,8 @@
 		"loading_slow": "सामान्य से अधिक समय लग रहा है",
 		"reload": "फिर से लोड करें",
 		"load_failed": "मानचित्र लोड नहीं हो सका",
-		"loaded": "मानचित्र लोड हो गया"
+		"loaded": "मानचित्र लोड हो गया",
+		"needs_javascript": "मानचित्र और आगमन देखने के लिए JavaScript चालू करें"
 	},
 	"context-menu": {
 		"start_here": "यहाँ से शुरू करें",
@@ -449,7 +453,14 @@
 		"yesterday_at": "बीते कल {time} पर"
 	},
 	"skip_to_main_content": "मुख्य सामग्री पर जाएं",
-	"regions": {},
+	"regions": {
+		"choose": "क्षेत्र चुनें",
+		"search": "क्षेत्र खोजें",
+		"no_matches": "कोई क्षेत्र नहीं मिला",
+		"load_failed": "क्षेत्रों की सूची लोड नहीं हो सकी।",
+		"choose_failed": "यह क्षेत्र नहीं खुल सका। फिर से कोशिश करें।",
+		"home": "होम"
+	},
 	"stop_subtitle": {
 		"code": "स्टॉप {code}",
 		"code_direction": "स्टॉप {code}, {direction}",
